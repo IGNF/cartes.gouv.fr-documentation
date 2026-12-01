@@ -67,6 +67,14 @@ fetch(window.location.origin + "/api/users/me", {
 let isFormValid = true;
 let isSendingForm = false;
 
+let firstInvalidField = null;
+
+let setFirstInvalidField = function (inputId) {
+    if (!firstInvalidField) {
+        firstInvalidField = document.getElementById(inputId);
+    }
+};
+
 //Listener pour le nombre de caractères restants du textarea
 document.getElementById("input-message").addEventListener("input", function (e) {
     let num = 8000 - e.target.value.length;
@@ -216,15 +224,17 @@ let sendForm = async function () {
             });
     } else {
         document.title = "Erreur - Nous écrire | Aide | cartes.gouv.fr";
+        firstInvalidField.focus();
     }
 };
 
 //Fonction de vérification de la validité du formulaire
 let checkForm = function (formContent) {
     isFormValid = true;
+    firstInvalidField = null;
     checkMail(formContent.email_contact);
-    checkFirstName(formContent.first_name);
     checkLastName(formContent.last_name);
+    checkFirstName(formContent.first_name);
     checkCategory(formContent.category);
     checkOrganization(formContent.organization);
     checkMessage(formContent.message);
@@ -239,6 +249,7 @@ let checkMail = function (mail) {
     if (!mail || !mail.match(/^[\w-.]+@([\w-]+\.)+[\w-]{2,}$/)) {
         document.getElementById("mail-input-group").classList.toggle("fr-input-group--error");
         document.getElementById("input-mail-messages-group").innerHTML = "<p class='fr-error-text'> Veuillez saisir une adresse électronique valide </p>";
+        setFirstInvalidField("input-mail");
         isFormValid = false;
     }
 };
@@ -252,6 +263,7 @@ let checkFirstName = function (firstName) {
     if (!firstName) {
         document.getElementById("first-name-input-group").classList.toggle("fr-input-group--error");
         document.getElementById("input-first-name-messages-group").innerHTML = "<p class='fr-error-text'> Veuillez saisir votre prénom </p>";
+        setFirstInvalidField("input-first-name");
         isFormValid = false;
     }
 };
@@ -265,6 +277,7 @@ let checkLastName = function (lastName) {
     if (!lastName) {
         document.getElementById("last-name-input-group").classList.toggle("fr-input-group--error");
         document.getElementById("input-last-name-messages-group").innerHTML = "<p class='fr-error-text'> Veuillez saisir votre nom </p>";
+        setFirstInvalidField("input-last-name");
         isFormValid = false;
     }
 };
@@ -279,6 +292,7 @@ let checkCategory = function (category) {
         document.getElementById("fr-fieldset-radio-messages-group").classList.toggle("fr-input-group--error");
         document.getElementById("fr-fieldset-radio-messages-group").innerHTML =
             "<p class='fr-error-text'> Veuillez indiquer si vous êtes un particulier ou un professionnel </p>";
+        setFirstInvalidField("input-category-0");
         isFormValid = false;
     }
 };
@@ -292,6 +306,7 @@ let checkOrganization = function (organization) {
     if (!organization && !document.getElementById("input-category-0").checked) {
         document.getElementById("organization-input-group").classList.toggle("fr-input-group--error");
         document.getElementById("input-organization-messages-group").innerHTML = "<p class='fr-error-text'> Veuillez saisir le nom de votre organisation </p>";
+        setFirstInvalidField("input-organization");
         isFormValid = false;
     }
 };
@@ -306,6 +321,7 @@ let checkMessage = function (message) {
         document.getElementById("message-input-group").classList.toggle("fr-input-group--error");
         document.getElementById("input-message-messages-group").innerHTML =
             "<p class='fr-error-text'> Veuillez saisir une demande d’au moins 10 caractères </p>";
+        setFirstInvalidField("input-message");
         isFormValid = false;
     }
 };
