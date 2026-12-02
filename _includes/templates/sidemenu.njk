@@ -26,12 +26,14 @@
                                 {% set level3Id = 'sidemenu-3-' ~ parentIdx ~ '-' ~ loop.index0 %}
                                 <li class="fr-sidemenu__item">
                                 {% if (not sublink.children | length) or sublink.clickableParent %}
-                                    <a class="fr-sidemenu__link"
-                                    href="{{ sublink.url | locale_url(lang) or sublink.externalUrl }}"
-                                    {% if sublink.externalUrl %} target="_blank" rel="noopener"{% endif %}
-                                    {% if sublink.url == page.url %} aria-current="page"{% endif %}>
-                                    {{ sublink.title }}
-                                    </a>
+                                    {% if sublink.title%}
+                                        <a class="fr-sidemenu__link"
+                                        href="{{ sublink.url | locale_url(lang) or sublink.externalUrl }}"
+                                        {% if sublink.externalUrl %} target="_blank" rel="noopener"{% endif %}
+                                        {% if sublink.url == page.url %} aria-current="page"{% endif %}>
+                                        {{ sublink.title }}
+                                        </a>
+                                    {% endif %}
                                 {% else %}
                                     <button class="fr-sidemenu__btn" aria-expanded="false" aria-controls="{{ level3Id }}" data-url="{{ sublink.url | locale_url(lang) or sublink.externalUrl }}">
                                     {{ sublink.title }}
