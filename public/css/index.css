@@ -329,6 +329,109 @@ div.fr-callout__text p {
     border-bottom: 1px solid var(--border-default-grey);
 }
 
+/* Page partenaires/ign/referentiels-description-territoire/vegetation-agriculture*/
+.vegetation-nav {
+    padding-top: 0;
+}
+
+.vegetation {
+    margin: 0;
+}
+
+.vegetation .fr-grid-row {
+    margin-top: 0 !important;
+}
+
+.vegetation .fr-col-lg-4 {
+    padding: 0 0.75rem 1.5rem 0.75rem;
+}
+
+.vegetation .fr-card--sm .fr-card__content .fr-tag {
+    background-color: var(--purple-glycine-950-100);
+    border-radius: 4px;
+}
+
+.vegetation .fr-card__title a:after {
+    display: none;
+}
+
+.vegetation .fr-card__body {
+    padding: 0 1.5rem;
+}
+
+.vegetation .fr-card__end {
+    margin-top: 0;
+}
+
+.vegetation .fr-card__end [class^="fr-icon-"]:before {
+    --icon-size: 1rem;
+    margin-right: 0.5rem;
+}
+
+.vegetation .fr-card--sm .fr-card__footer {
+    padding: 0 1.5rem;
+}
+
+.vegetation .fr-card__detail a {
+    font-size: 0.75rem;
+}
+
+.vegetation-tab table {
+    margin: 0;
+}
+
+.vegetation-tab p,
+.vegetation-tab a {
+    font-size: 0.875rem;
+    background-image: none;
+}
+
+.vegetation-tab p.fr-badge {
+    font-size: 0.75rem;
+}
+
+.vegetation-tab thead .first-col {
+    width: 20%;
+    background-color: var(--grey-900-175);
+}
+
+.vegetation-tab .fr-table__content table tbody td {
+    background-color: var(--background-alt-grey);
+}
+
+.vegetation-tab .fr-table__content table tbody td.first-col {
+    background-color: var(--background-default-grey);
+    font-weight: bold;
+}
+
+.vegetation-tab .blue {
+    background-color: var(--blue-france-925-125-hover);
+}
+
+.vegetation-tab .bold {
+    font-weight: bold;
+}
+
+.vegetation-tab .tag-group {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: flex-start;
+    align-items: flex-start;
+    align-self: stretch;
+    flex-wrap: wrap;
+}
+
+.vegetation-tab .fr-tag {
+    color: var(--text-action-high-blue-france);
+    background-color: var(--background-action-low-blue-france);
+    font-size: 0.75rem;
+}
+
+.vegetation-tab .fr-tag.tournesol {
+    color: var(--text-action-high-blue-france);
+    background-color: var(--background-contrast-yellow-tournesol);
+}
+
 /* Force le centrage pour les boutons aussi */
 a.custom-center-btn.fr-btn {
     display: flex !important;

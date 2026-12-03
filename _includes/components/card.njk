@@ -38,7 +38,7 @@
             </div>
             {% if card.detailEnd %}
                 <div class="fr-card__end">
-                    <p class="fr-card__detail">{{ card.detailEnd }}</p>
+                    <p class="fr-card__detail">{{ card.detailEnd | safe}}</p>
                 </div>
             {% endif %}
         </div>
