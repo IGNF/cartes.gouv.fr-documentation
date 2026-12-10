@@ -18,13 +18,11 @@ image:
 #### La BD Forêt v3 arrive
 
 La BD Forêt v3 est le nouveau référentiel géographique de l’IGN décrivant les essences forestières. Cette base de données est fondée sur une méthode de production innovante, permettant de mieux répondre aux besoins utilisateurs exprimés.\
-Depuis juin 2025, dans le cadre d’une démarche de co-construction du produit avec les utilisateurs, trois jeux de données test ont été diffusés par l’IGN.\
+A partir de juin 2025, dans le cadre d’une démarche de co-construction du produit avec les utilisateurs, trois jeux de données test ont été diffusés par l’IGN.\
 Il s’agissait encore à ce stade de données brutes issues directement de l’IA, et n’ayant donc pas fait l’objet de reprises manuelles de la part des photo-interprètes forêt de l’IGN. Ils ont néanmoins constitué une étape clé avant la production de la BD Forêt v3 sur l’ensemble de l’hexagone.\
 Nous remercions chaleureusement l’ensemble des utilisateurs nous ayant fait un retour au sujet de ces jeux test. Les réponses apportées ont permis d’améliorer le processus de production et d’orienter le travail de consolidation et reprise manuelle par photo-interprétation des données brutes issues de l’IA.
 
-À titre d’information, les données test de juin 2026 sont toujours disponibles : [**Tester la BD Forêt v3**]({{ urls.rechercher_une_donnee }}/dataset/BETA-IGN_JEU-TEST_BD-FORET-V3){target="_blank" rel="noopener noreferrer" title="Jeu de données test BD Forêt v3 JUIN 2026 - bêta - ouvre une nouvelle fenêtre"}
-
-Aujourd’hui, l’équipe projet BD Forêt v3 de l’IGN a finalisé la production de cinq départements pilotes (la Dordogne, le Haut-Rhin, l’Hérault, l’Isère et le Loiret). À la différence des jeux de données test produits jusqu’à présent, ces données issues de l’IA ont fait l’objet de reprises manuelles par photo-interprétation. 
+Aujourd’hui, l’équipe projet BD Forêt v3 de l’IGN a déjà finalisé la production de cinq départements pilotes (la Dordogne, le Haut-Rhin, l’Hérault, l’Isère et le Loiret). À la différence des jeux de données test produits jusqu’à présent, ces données issues de l’IA ont fait l’objet de reprises manuelles par photo-interprétation. 
 
 Les données des cinq départements pilotes peuvent être téléchargées :
 
@@ -58,11 +56,12 @@ Si vous le souhaitez, vous pouvez nous faire des retours sur ces données en par
 
 #### Les prochaines étapes du projet :
 
-La production de cinq départements pilotes (la Dordogne, le Haut-Rhin, l’Hérault, l’Isère et le Loiret) étant aboutie, l’équipe projet BD Forêt v3 de l’IGN a décidé d’étendre la production sur le reste de l’hexagone.
+Suite à la production de ces cinq départements pilotes, la production va être étendue progressivement d'ici fin 2027 au reste de l’hexagone.
 
 #### À qui s’adresse la BD Forêt v3 ?
 
-Vous souhaitez mieux connaître les forêts françaises et leurs essences ? La BD Forêt v3 s’adresse notamment :
+Vous souhaitez mieux connaître les forêts françaises et leurs essences ? La BD Forêt est faite pour vous !
+La BD Forêt v3 s’adresse notamment :
 - aux acteurs de la filière forêt-bois
 - aux collectivités territoriales
 - aux professionnels de l’aménagement du territoire
@@ -84,22 +83,21 @@ Les forêts occupent 17,6 millions d’hectares du territoire hexagonal et sont 
 <br>
 
 Produite par l’IGN, la BD Forêt est le référentiel géographique national décrivant les essences forestières. Elle fournit une information objective, homogène et fiable, indispensable aux acteurs publics et privés.\
-C’est dans ce contexte que le projet de production de la BD Forêt v3, en cours, a vu le jour. Il représente un véritable tournant dans la cartographie forestière, en termes de connaissances mais aussi d’innovation technique.
+C’est dans ce contexte que le projet de production de la BD Forêt v3, a vu le jour. Il représente un véritable tournant dans la cartographie forestière, en termes de connaissances mais aussi d’innovation technique.
 
 #### BD Forêt v3 : un tournant technologique :
 
-Dans la continuité de la BD Forêt v1 et v2, la BD Forêt v3 marque un renouveau majeur dans la cartographie forestière. Elle apportera à ses utilisateurs des informations actualisées sur les occupations forestières dans l’Hexagone.
+Dans la continuité de la BD Forêt v1 et v2, la BD Forêt v3 marque un renouveau majeur dans la cartographie forestière. Elle apporte à ses utilisateurs des informations actualisées sur les occupations forestières dans l’hexagone.
 
-##### Les apports clés de la v3 :
+##### Les apports clés de la BD Forêt v3 par rapport à la V2 :
 
 - Actualisation rapide :\
     Couverture de l’ensemble du territoire hexagonal en un an seulement
 - Finesse géométrique accrue :\
     Distinction des essences dès 0,5 hectare
 - Finesse sémantique renforcée :\
-    Nomenclature cible enrichie à 35 postes
-- Processus de production innovant mobilisant :\
-    L’intelligence artificielle
+    Distinction de 12 nouvelles essences ou mélanges d’essences par rapport à la BD Forêt v2
+- Processus de production innovant faisant appel à l’intelligence artificielle
 
 <br>
 
@@ -125,24 +123,24 @@ Ces travaux ont bénéficié d’un accès aux moyens de calcul de l’IDRIS au 
 
 ##### Rythme de mises à jour :
 
-Le recours à l’intelligence artificielle permet d’envisager une mise à jour tous les six ans, en adéquation avec les besoins exprimés par les utilisateurs. Le recours à l’IA pour produire la donnée permet de réduire de façon significative les délais et les coûts futurs des mises à jour.
+Le recours à l’intelligence artificielle permet d’envisager une mise à jour tous les six ans, en adéquation avec les besoins exprimés par les utilisateurs. Le recours à l’IA pour produire la donnée permet de réduire de façon significative les délais et les coûts des futures mises à jour.
 
 ##### Millésimes :
 
-La BD Forêt v3 est construite à partir de la BD ORTHO. Le millésime diffusé correspondra au millésime de la BD ORTHO utilisée pour chaque département.
+La BD Forêt v3 est notamment construite à partir de la BD ORTHO. Le millésime diffusé correspondra au millésime de la BD ORTHO utilisée pour chaque département.
 
 ##### Couverture géographique :
 
-La BD Forêt v3 sera disponible sur l’ensemble de la France hexagonale et la Corse courant 2027.\
-Elle ne couvre pas les DROM mais des produits équivalents, adaptés à ces territoires, sont en cours de production : les cartographies des formations végétales, disponibles avec le lien suivant : [CARTOS VEGETATION DROM]({{ urls.rechercher_une_donnee }}/dataset/IGNF_CARTO-VEGETATION){target="_blank" rel="noopener noreferrer" title="CARTOS VEGETATION DROM - ouvre une nouvelle fenêtre"}
+La BD Forêt v3 couvrira l’ensemble de la France hexagonale et la Corse d'ici fin 2027.\
+Elle ne couvre pas les DROM mais des produits équivalents, adaptés à ces territoires, sont disponibles, notamment en Guadeloupe, Martinique et Mayotte : [CARTOS VEGETATION DROM]({{ urls.rechercher_une_donnee }}/dataset/IGNF_CARTO-VEGETATION){target="_blank" rel="noopener noreferrer" title="CARTOS VEGETATION DROM - ouvre une nouvelle fenêtre"}
 
 ##### Commanditaire de la donnée :
 
-La production de la BD Forêt v3 est commanditée et financée par le Ministère de l’Agriculture et de la Souveraineté Alimentaire (MASA). 
+La production de la BD Forêt v3 est commanditée et financée par le Ministère de l’Agriculture, de l'Agro-alimentaire et de la Souveraineté Alimentaire (MAASA). 
 
 ##### Un Grand Projet Numérique de l’État :
 
-Le projet BD Forêt v3 fait partie des grands projets numériques de l’État, et l’IGN a reçu le feu vert de la Direction interministérielle du numérique (DINUM) afin de la mener à bien.
+Le projet BD Forêt v3 fait partie des grands projets numériques de l’État, et l’IGN a reçu le feu vert de la Direction interministérielle du numérique (DINUM) pour le mener à bien.
 
 ##### Usages identifiés :
 
@@ -162,10 +160,9 @@ Les études de besoins et les discussions avec les utilisateurs ont permis de fa
 
 #### Comité des utilisateurs
 
-Un comité des utilisateurs a été mis en place afin de co-construire la BD Forêt v3 avec ses futurs utilisateurs. Les retours émis permettent aux équipes de l’IGN d’ajuster la chaîne de traitement en conséquence, afin de mieux répondre aux attentes exprimées.\
-Ces comités sont maintenus, mais avec un rythme moins soutenu. Ils permettront à l’équipe projet BD Forêt v3 de rendre compte de l’avancée de la production, et aux utilisateurs de poser leurs éventuelles questions sur ces données.
+Un comité des utilisateurs a été mis en place afin de co-construire la BD Forêt v3 avec ses futurs utilisateurs. Les retours émis ont permis aux équipes de l’IGN d’ajuster la chaîne de traitement en conséquence, afin de mieux répondre aux attentes exprimées.\
 
-Si vous souhaitez participer activement à la co-construction de la BD Forêt v3 et intégrer le comité des utilisateurs, vous pouvez nous contacter via l’adresse suivante : <carto.forestiere@ign.fr>
+Si vous souhaitez rejoindre le comité des utilisateurs, vous pouvez nous contacter via l’adresse suivante : <carto.forestiere@ign.fr>
 
 #### Contact :
 
