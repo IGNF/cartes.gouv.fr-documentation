@@ -96,7 +96,7 @@ Dans la continuité de la BD Forêt v1 et v2, la BD Forêt v3 marque un renouvea
 - Finesse géométrique accrue :\
     Distinction des essences dès 0,5 hectare
 - Finesse sémantique renforcée :\
-    Distinction de 12 nouvelles essences ou mélange d’essence par rapport à la BD Forêt v2
+    Distinction de 12 nouvelles essences ou mélanges d’essences par rapport à la BD Forêt v2
 - Processus de production innovant faisant appel à l’intelligence artificielle
 
 <br>
