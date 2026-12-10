@@ -1,10 +1,12 @@
 {% if not card %}
     {% set card = params %}
 {% endif %}
-<div class="fr-card {% if not card.externalUrl %} fr-enlarge-link {% endif %} {% if card.small %} fr-card--sm {% endif %} {% if card.horizontal %} fr-card--horizontal {% endif %} {{ card.addClass }} {% if card.black %} tile--black{% endif %}">
+<div class="fr-card {% if not card.externalUrl %} fr-enlarge-link {% endif %} {% if card.hide_arrow %} frx-card-hide-arrow {% endif %} {% if card.small %} fr-card--sm {% endif %} {% if card.horizontal %} fr-card--horizontal {% endif %} {{ card.addClass }} {% if card.black %} tile--black{% endif %}">
     <div class="fr-card__body">
         <div class="fr-card__content">
-            {% if card.url is string %}
+            {% if card.url is string and card.url.indexOf("http") == 0 %}
+                {% set cardUrl = card.url %}
+            {% elif card.url is string %}
                 {% set cardUrl = card.url | locale_url %}
             {% else %}
                 {% set cardUrl = card.externalUrl %}
@@ -23,6 +25,7 @@
             <p class="fr-card__desc">{{ card.description }}</p>
             <div class="fr-card__start">
                 {% if card.tags and (card.show_tag is not defined or card.show_tag) %}
+                    {% set tags_as_badges = card.tags_as_badges %}
                     {% set tags = card.tags %}
                     {% include "components/taggroup-disabled.njk" %}
                 {% endif %}
@@ -36,9 +39,9 @@
                     <p class="fr-card__detail">{{ card.detail }}</p>
                 {% endif %}
             </div>
-            {% if card.detailEnd %}
+            {% if card.detail_end %}
                 <div class="fr-card__end">
-                    <p class="fr-card__detail">{{ card.detailEnd | safe}}</p>
+                    <p class="fr-card__detail {% if card.detail_end_icon %} fr-icon-{{ card.detail_end_icon }} {% endif %}">{{ card.detail_end | safe }}</p>
                 </div>
             {% endif %}
         </div>
