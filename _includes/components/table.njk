@@ -1,20 +1,57 @@
 {% if not table %}
     {% set table = params %}
 {% endif %}
-<div class="fr-table {{ table.class | default('fr-table--layout-fixed') }}">
-    <table>
-        <caption>{{ table.title }}</caption>
-        <thead>
-            <tr>
-                {% for header in table.headers %}<th scope="col">{{ header }}</th>{% endfor %}
-            </tr>
-        </thead>
-        <tbody>
-            {% for row in table.data %}
+{% if table.custom %}
+    <div class="fr-table fr-table--multiline fr-table--layout-fixed frx-table-no-margin {{ table.class }}">
+        <div class="fr-table__wrapper">
+            <div class="fr-table__container">
+                <div class="fr-table__content">
+                    <table>
+                        <caption>{{ table.title }}</caption>
+                        {% if table.first_column_width %}
+                            <colgroup>
+                                <col style="width: {{ table.first_column_width }};">
+                            </colgroup>
+                        {% endif %}
+                        <thead>
+                            <tr>
+                                {% for header in table.headers %}
+                                    {% set background = table.first_cell_background if loop.first else table.first_row_background %}
+                                    <th scope="col"{% if background %} style="background-color: {{ background }};"{% endif %}>{{ header }}</th>
+                                {% endfor %}
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for row in table.data %}
+                                <tr>
+                                    {% for col in row %}
+                                        {% set background = table.first_column_background if loop.first else table.cells_background %}
+                                        <td {% if background or (loop.first and table.first_column_bold) %} style="{% if background %}background-color: {{ background }};{% endif %}{% if loop.first and table.first_column_bold %}font-weight: bold;{% endif %}"{% endif %}>{{ col | safe }}</td>
+                                    {% endfor %}
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+{% else %}
+    <div class="fr-table {{ table.class | default('fr-table--layout-fixed') }}">
+        <table>
+            <caption>{{ table.title }}</caption>
+            <thead>
                 <tr>
-                    {% for col in row %}<td>{{ col | safe }}</td>{% endfor %}
+                    {% for header in table.headers %}<th scope="col">{{ header }}</th>{% endfor %}
                 </tr>
-            {% endfor %}
-        </tbody>
-    </table>
-</div>
+            </thead>
+            <tbody>
+                {% for row in table.data %}
+                    <tr>
+                        {% for col in row %}<td>{{ col | safe }}</td>{% endfor %}
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{% endif %}

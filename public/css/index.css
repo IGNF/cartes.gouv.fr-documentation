@@ -329,6 +329,40 @@ div.fr-callout__text p {
     border-bottom: 1px solid var(--border-default-grey);
 }
 
+.fr-card.frx-card-hide-arrow .fr-card__title a::after {
+    display: none;
+}
+
+.fr-card.fr-enlarge-link.frx-card-hide-arrow .fr-card__content {
+    padding-bottom: 1.5rem;
+}
+
+.frx-table-no-margin table {
+    margin: 0;
+}
+
+.frx-table-tags .fr-tag {
+    margin-block: 0.2rem;
+}
+
+.frx-table-tags > li {
+    line-height: normal;
+}
+
+.frx-tags-blue .fr-tag {
+    color: var(--text-action-high-blue-france);
+    background-color: var(--background-action-low-blue-france);
+}
+
+.frx-tags-yellow .fr-tag {
+    color: var(--text-action-high-blue-france);
+    background-color: var(--background-contrast-yellow-tournesol);
+}
+
+.frx-link-no-underline {
+    background-image: none;
+}
+
 /* Force le centrage pour les boutons aussi */
 a.custom-center-btn.fr-btn {
     display: flex !important;
