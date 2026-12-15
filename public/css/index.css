@@ -363,12 +363,6 @@ div.fr-callout__text p {
     background-image: none;
 }
 
-/* Niveau de service - Alignement bouton flux rss  */
-.rss-btn {
-    text-align: right;
-    margin-top: 0.375rem;
-}
-
 /* Force le centrage pour les boutons aussi */
 a.custom-center-btn.fr-btn {
     display: flex !important;
