@@ -5,7 +5,7 @@ tags:
     - WFS
 eleventyNavigation:
     key: Sélection d’objets WFS
-    order: 5
+    order: 6
 pictogram: digital/internet.svg
 summary:
     visible: true

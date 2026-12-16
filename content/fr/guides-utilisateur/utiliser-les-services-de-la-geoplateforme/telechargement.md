@@ -31,7 +31,7 @@ Elle s’appuie sur 3 méthodes :
 
 <br>
 
-Son usage est limité à 10 requêtes par seconde depuis une même adresse IP.
+Son usage est limité à 5 requêtes/5s avec bannissement de 5 minutes depuis une même adresse IP.
 
 Attention, **les résultats des requêtes sont paginés**. Pour parcourir les résultats, les paramètres sont :
 - **`page`** : débute à 1 (valeur par défaut)

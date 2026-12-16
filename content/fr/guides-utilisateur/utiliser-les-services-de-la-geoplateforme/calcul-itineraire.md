@@ -21,7 +21,7 @@ pictogram: system/system.svg
 
 L’API de calcul d’itinéraire de la Géoplateforme permet d’obtenir un itinéraire entre deux points selon un profil de parcours particulier.
 
-Son usage est limité à 5 requêtes par seconde depuis une même adresse IP.
+Son usage est limité à 10 requêtes par seconde depuis une même adresse IP.
 
 Le calcul peut être paramétré, en fonction du besoin, selon plusieurs options détaillées :
 - la méthode de calcul : chemin le plus court ou le plus rapide

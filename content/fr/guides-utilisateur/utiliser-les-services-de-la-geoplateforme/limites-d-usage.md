@@ -41,7 +41,7 @@ Les limites d’usage fixées sont les suivantes :
         ["Diffusion d’images WMS-Raster", "40 requêtes/s"],
         ["Diffusion d’images WMS-Vecteur", "50 requêtes/s"],
         ["Diffusion d’objets WFS", "30 requêtes/s"],
-        ["Téléchargement", "10 requêtes/s"],
+        ["Téléchargement", "5 requêtes/5s avec bannissement de 5 minutes"],
         ["Téléchargement partiel", "200 requêtes/s"],
         ["Découverte des métadonnées CSW", "15 requêtes/s"],
         ["Géocodage", "50 requêtes/s"],

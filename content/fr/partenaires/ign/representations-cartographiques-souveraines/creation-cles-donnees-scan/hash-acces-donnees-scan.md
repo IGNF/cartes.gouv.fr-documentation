@@ -1,9 +1,9 @@
 ---
-title: Accès aux données SCAN par la création d’une clé HASH
+title: Créer et configurer de votre clé
 description: Accès aux données SCAN par la création d’une clé HASH
 eleventyNavigation:
-    key: Accès aux données SCAN par la création d’une clé HASH
-    order: 4
+    key: Créer et configurer de votre clé
+    order: 6
 summary:
     visible: true
     depth: 6

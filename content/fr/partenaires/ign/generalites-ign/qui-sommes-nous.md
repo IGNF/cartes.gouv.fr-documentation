@@ -9,6 +9,7 @@ image:
     alt: IGN
 ---
 
+
 [L’IGN, cartographe du service public](https://www.ign.fr/institut/lign-cartographe-du-service-public){target="_blank" rel="noopener noreferrer" title="ign.fr/institut/lign-cartographe-du-service-public - ouvre une nouvelle fenêtre"}
 
 Outiller la Nation pour comprendre son territoire à l’heure des grands bouleversements environnementaux et numériques : telle est la raison d’être de l’IGN, le cartographe du service public.

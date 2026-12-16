@@ -37,9 +37,9 @@ ArcGIS Online est la plateforme SaaS (<span lang="en">_Software as a Service_</s
 
 :::callout Téléchargement du tutoriel ArcGIS Online
 {{ component("download", {
-    title: "ArcGIS_Earth_et_les_Geoservices.pdf",
-    href: "https://data.geopf.fr/annexes/ressources/documentation/ArcGIS_Earth_et_les_Geoservices.pdf",
-    detail: "PDF - 2,20 Mo"
+    title: "ArcGIS_Online_et_les_Geoservices.pdf",
+    href: "https://data.geopf.fr/annexes/ressources/documentation/ArcGIS_Online_et_les_Geoservices.pdf",
+    detail: "PDF - 5,97 Mo"
 }) }}
 :::
 
@@ -53,8 +53,8 @@ ArcGIS Pro est l’application SIG bureautique d’Esri, qui prend en charge la 
 
 :::callout Téléchargement du tutoriel ArcGIS Pro
 {{ component("download", {
-    title: "ArcGIS_Earth_et_les_Geoservices.pdf",
-    href: "https://data.geopf.fr/annexes/ressources/documentation/ArcGIS_Earth_et_les_Geoservices.pdf",
-    detail: "PDF - 2,20 Mo"
+    title: "ArcGIS_Pro_et_les_Geoservices.pdf",
+    href: "https://data.geopf.fr/annexes/ressources/documentation/ArcGIS_Pro_et_les_Geoservices.pdf",
+    detail: "PDF - 2,73 Mo"
 }) }}
 :::
