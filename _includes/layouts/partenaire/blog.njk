@@ -5,7 +5,7 @@ layout: layouts/base.njk
 {% from "components/component.njk" import component with context %}
 <div class="fr-container">
   <div class="fr-grid-row">
-    <div class="fr-col-12 fr-col-md-4">
+    <div class="fr-col-12 frx-col-md-3-25">
       {% set navContext = eleventyNavigation.nav | getNavigationContext %}
       {% set navCollection = collections[navContext.collectionName] %}
       {% set navLinks = navCollection | filterCollectionLang | eleventyNavigation %}
@@ -33,7 +33,7 @@ layout: layouts/base.njk
       {% set sidemenuTitle = navContext.title %}
       {% include "templates/sidemenu.njk" %}
     </div>
-    <div id="contenu" class="fr-col-12 fr-col-md-8 fr-py-12v">
+    <div id="contenu" class="fr-col-12 frx-col-md-8-75 fr-py-8v">
       <div class="fr-grid-row">
         <div class="fr-col-12">
           {% if showBreadcrumb %}
@@ -43,10 +43,10 @@ layout: layouts/base.njk
           {% if parentData %}
             <div class="fr-grid-row fr-grid-row--gutters fr-mb-2v" data-pagefind-ignore>
               {% if parentData.image %}
-                <div class="fr-col-auto" style="width: 150px; height: 150px; overflow: hidden;">
+                <div class="fr-col-auto" style="width: 105px; height: 105px; overflow: hidden;">
                   <img src="{{ parentData.image.src }}"
                       alt="{{ parentData.image.alt }}"
-                      style="width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: 8px;">
+                      style="width: 100%; height: 100%; object-fit: cover; object-position: center;">
                 </div>
               {% endif %}
               <div class="fr-col">
@@ -57,23 +57,26 @@ layout: layouts/base.njk
                   {% include "components/taggroup-disabled.njk" %}
                 {% endif %}
                 {% if parentData.description %}
-                  <p class="fr-text--bold">{{ parentData.description }}</p>
+                  <p class="fr-text--bold fr-mb-1v">{{ parentData.description }}</p>
+                {% endif %}
+                {% if parentData and parentData.link %}
+                  <a title="{{ parentData.link.title }} - ouvre une nouvelle fenêtre" href="{{ parentData.link.url }}" target="_blank" rel="noopener noreferrer" class="fr-link">{{ parentData.link.title }}</a>
                 {% endif %}
               </div>
             </div>
             {% if parentData.quote %}
-              <div class="fr-grid-row fr-grid-row--gutters" data-pagefind-ignore>
-                <span class="fr-col-auto fr-icon-quote-fill fr-icon--lg fr-text-title--blue-france" aria-hidden="true"></span>
-                <p class="fr-col">{{ parentData.quote }}</p>
+              <div class="fr-grid-row fr-grid-row--middle fr-mt-1v fr-mb-12v" style="column-gap: 0.75rem">
+                <span class="fr-col-auto fr-icon-quote-fill fr-icon--xl" style="color: var(--blue-france-main-525)" aria-hidden="true"></span>
+                <p class="fr-col fr-text--sm fr-mb-0 fr-text-mention--grey">{{ parentData.quote }}</p>
               </div>
             {% endif %}
           {% else %}
             <div class="fr-grid-row fr-grid-row--gutters fr-mb-2v">
               {% if image %}
-                <div class="fr-col-auto" style="width: 150px; height: 150px; overflow: hidden;">
+                <div class="fr-col-auto" style="width: 105px; height: 105px; overflow: hidden;">
                   <img src="{{ image.src }}"
                       alt="{{ image.alt }}"
-                      style="width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: 8px;">
+                      style="width: 100%; height: 100%; object-fit: cover; object-position: center;">
                 </div>
               {% endif %}
               <div class="fr-col">
@@ -83,14 +86,17 @@ layout: layouts/base.njk
                   {% include "components/taggroup-disabled.njk" %}
                 {% endif %}
                 {% if description %}
-                  <p class="fr-text--bold">{{ description }}</p>
+                  <p class="fr-text--bold fr-mb-1v">{{ description }}</p>
+                {% endif %}
+                {% if link %}
+                  <a title="{{ link.title }} - ouvre une nouvelle fenêtre" href="{{ link.url }}" target="_blank" rel="noopener noreferrer" class="fr-link">{{ link.title }}</a>
                 {% endif %}
               </div>
             </div>
             {% if quote %}
-              <div class="fr-grid-row fr-grid-row--gutters">
-                <span class="fr-col-auto fr-icon-quote-fill fr-icon--lg fr-text-title--blue-france" aria-hidden="true"></span>
-                <p class="fr-col">{{ quote }}</p>
+              <div class="fr-grid-row fr-grid-row--middle fr-mt-1v fr-mb-12v" style="column-gap: 0.75rem">
+                <span class="fr-col-auto fr-icon-quote-fill fr-icon--xl" style="color: var(--blue-france-main-525)" aria-hidden="true"></span>
+                <p class="fr-col fr-text--sm fr-mb-0 fr-text-mention--grey">{{ quote }}</p>
               </div>
             {% endif %}
           {% endif %}

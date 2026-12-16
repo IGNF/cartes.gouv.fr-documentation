@@ -278,22 +278,22 @@ tertiaryTitle: Comparer les données
             "Couverture",
             "<ul class='fr-tags-group fr-tags-group--sm frx-table-tags frx-tags-blue'>
                 <li>
-                    <span class='fr-tag'>France entière</span>
+                    <span class='fr-tag'>France entière</span>
                 </li>
             </ul>",
             "<ul class='fr-tags-group fr-tags-group--sm frx-table-tags frx-tags-blue'>
                 <li>
-                    <span class='fr-tag'>France entière</span>
+                    <span class='fr-tag'>France entière</span>
                 </li>
             </ul>",
             "<ul class='fr-tags-group fr-tags-group--sm frx-table-tags frx-tags-blue'>
                 <li>
-                    <span class='fr-tag'>France entière</span>
+                    <span class='fr-tag'>France entière</span>
                 </li>
             </ul>",
             "<ul class='fr-tags-group fr-tags-group--sm frx-table-tags frx-tags-blue'>
                 <li>
-                    <span class='fr-tag'>France entière</span>
+                    <span class='fr-tag'>France entière</span>
                 </li>
             </ul>",
             "Communes urbaines denses et intermédiaires de métropole et des DROM"

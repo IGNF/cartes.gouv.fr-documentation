@@ -70,6 +70,20 @@ pre:not([class*="language-"]) {
 }
 
 /* Custom DSFR */
+@media (min-width: 48em) {
+    .frx-col-md-3-25 {
+        flex: 0 0 calc(325% / 12);
+        width: calc(325% / 12);
+        max-width: calc(325% / 12);
+    }
+
+    .frx-col-md-8-75 {
+        flex: 0 0 calc(875% / 12);
+        width: calc(875% / 12);
+        max-width: calc(875% / 12);
+    }
+}
+
 .fr-pagination__list {
     justify-content: center !important;
 }
@@ -183,6 +197,11 @@ div.fr-callout__text p {
 .fr-alert {
     margin-top: 1.5rem;
     margin-bottom: 1.5rem;
+}
+
+.frx-icon--xl::before,
+.frx-icon--xl::after {
+    --icon-size: 2.5rem;
 }
 
 /* Copier coller pour element de code */
@@ -436,7 +455,6 @@ a.custom-center-btn.fr-btn {
 
 .dsfr-doc-tab-navigation {
     margin-bottom: 2rem;
-    padding-top: 1rem;
 }
 
 .dsfr-doc-tab-navigation .fr-sidemenu {
@@ -470,10 +488,6 @@ a.custom-center-btn.fr-btn {
 }
 
 @media (width>=48em) {
-    .dsfr-doc-tab-navigation {
-        padding-top: 2rem;
-    }
-
     .dsfr-doc-tab-navigation .fr-sidemenu__inner {
         box-shadow: none;
         padding: 0;
