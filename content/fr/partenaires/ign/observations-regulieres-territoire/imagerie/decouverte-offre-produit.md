@@ -1,12 +1,10 @@
 ---
 title: Découverte de l’offre produit
-#layout: layouts/partenaire/parent_nav_tertiaire.njk
 description: Comprendre et comparer ce que contient l’offre de données et services Imagerie de l’Institut national de l’information géographique et forestière
 eleventyNavigation:
     key: Découverte de l’offre produit - imagerie
     order: 1
     title: Découverte de l’offre produit
-#tertiaryTitle: Présentation
 ---
 
 {% from "components/component.njk" import component with context %}

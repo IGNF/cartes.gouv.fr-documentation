@@ -204,16 +204,15 @@ Le nouveau mode de calcul des vitesses (septembre 2023) s’inspire très largem
     ]
 }) }}
 
-*les vitesses brutes sont ensuite diminuées par une pénalité liée à la longueur et à la sinuosité du tronçon, à la
-densité du bâti environnant, ainsi qu’à la proximité d’écoles.
+<p class="fr-text--sm">* Les vitesses brutes sont ensuite diminuées par une pénalité liée à la longueur et à la sinuosité du tronçon, à la densité du bâti environnant, ainsi qu’à la proximité d’écoles.</p>
 
 #### Calcul des pénalités
 
 **Préalable : calcul des zones de densité de bâtiments**
 
-Une carte de chaleur est calculée à partir de la classe Bâtiment. Les objets sélectionnés sont :
-- "Construction légère" = faux ou `null`,
-- "Etat de l’objet" = « En service »,
+Une carte de chaleur est calculée à partir de la classe `Bâtiment`. Les objets sélectionnés sont :
+- « Construction légère » = « faux » ou `null`,
+- « État de l’objet » = « En service »,
 - Surface comprise entre 35 et 2000 m².
 
 <br>
@@ -246,8 +245,8 @@ La valeur est enfin arrondie aux 5 km/h supérieur pour les objets d’importan
         ["Longueur", "Tronçon dont la longueur est inférieure ou égale à 80 m ET dont la nature est différente de « Route empierrée », « chemin » et « sentier » ET possède à ses deux sommets 3 liens ou plus avec des tronçons de nature différente de « Route empierrée », « chemin » et « sentier ».", "(80 - longueur) / 4"],
         ["Relance ronds-points proches (tronçons connexes)", "La longueur est inférieure à 300 m ET le tronçon touche 2 tronçons de Nature = « Rond-point »", "Arrondi entier le plus proche (300 - longueur) / 5 (coût maximum : 60 %)"],
         ["Relance ronds-points proches (tronçons connexes)", "La longueur est inférieure à 300 m ET le tronçon touche 4 tronçons de Nature = « Rond-point »", "Arrondi entier le plus proche (300 - longueur) / 7,5 (coût maximum : 40 %)"],
-        ["Sinuosité", "Longueur du tronçon / distance entre les 2 extrémités >= 1,25", "20 %"],
-        ["Sinuosité", "Longueur du tronçon / distance entre les 2 extrémités >= 1,05", "10 %"],
+        ["Sinuosité", "Longueur du tronçon / distance entre les 2 extrémités ≥ 1,25", "20 %"],
+        ["Sinuosité", "Longueur du tronçon / distance entre les 2 extrémités ≥ 1,05", "10 %"],
         ["Stop", "La longueur du tronçon < 300 m hors Nature « Bretelle ». Si un tronçon d’importance 3 touche un seul tronçon d’importance 1 ou 2", "Arrondi entier le plus proche (300 - longueur) / 3,75 (coût maximum : 80 %)"],
         ["Stop", "La longueur du tronçon < 300 m hors Nature « Bretelle ». Si un tronçon d’importance 4 touche un seul tronçon d’importance 1 à 3", "Arrondi entier le plus proche (300 - longueur) / 3,75 (coût maximum : 80 %)"],
         ["Stop", "La longueur du tronçon < 300 m hors Nature « Bretelle ». Si un tronçon d’importance 5 touche un seul tronçon d’importance 1 à 4", "Arrondi entier le plus proche (300 - longueur) / 3,75 (coût maximum : 80 %)"],
@@ -270,7 +269,7 @@ Contrainte sur l’attribut : Valeur obligatoire (calculée).
 
 Pour les piétons, les calculs sont basés sur les critères suivants :
 
-- NATURE = "Autoroute" & IMPORTANCE = "1" <span class="fr-icon-arrow-right-line"></span> 0 km/h
-- NATURE = "Autoroute" & IMPORTANCE = "2" <span class="fr-icon-arrow-right-line"></span> 0 km/h
-- NATURE = "Autoroute" & IMPORTANCE = "3" <span class="fr-icon-arrow-right-line"></span> 0 km/h
+- NATURE = « Autoroute » & IMPORTANCE = « 1 » <span class="fr-icon-arrow-right-line"></span> 0 km/h
+- NATURE = « Autoroute » & IMPORTANCE = « 2 » <span class="fr-icon-arrow-right-line"></span> 0 km/h
+- NATURE = « Autoroute » & IMPORTANCE = « 3 » <span class="fr-icon-arrow-right-line"></span> 0 km/h
 - Autres axes <span class="fr-icon-arrow-right-line"></span> 4 km/h

@@ -1,7 +1,17 @@
-<ul class="fr-tags-group" data-pagefind-ignore>
-    {% for tag in tags | filterTagList %}
-        <li>
-            <p class="fr-tag {% if small_tags %} fr-tag--sm {% endif %}">{{ tag }}</p>
-        </li>
-    {% endfor %}
-</ul>
+{% if tags_as_badges %}
+    <ul class="fr-badges-group"  data-pagefind-ignore>
+        {% for tag in tags | filterTagList %}
+            <li>
+                <p class="fr-badge fr-badge--purple-glycine{% if small_tags %} fr-badge--sm {% endif %}">{{ tag }}</p>
+            </li>
+        {% endfor %}
+    </ul>
+{% else %}
+    <ul class="fr-tags-group" data-pagefind-ignore>
+        {% for tag in tags | filterTagList %}
+                <li>
+                    <p class="fr-tag{% if small_tags %} fr-tag--sm {% endif %}">{{ tag }}</p>
+                </li>
+        {% endfor %}
+    </ul>
+{% endif %}

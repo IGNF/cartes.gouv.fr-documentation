@@ -2,13 +2,13 @@
     {% set card_list = params %}
 {% endif %}
 {% if card_list.items and card_list.items.length %}
-  <div class="fr-grid-row fr-grid-row--gutters fr-mt-6w" data-pagefind-ignore>
+  <div class="fr-grid-row fr-grid-row--gutters fr-mb-4w" data-pagefind-ignore>
     {% for item in card_list.items %}
-      <div class="fr-col-12 fr-col-md-6 fr-col-lg-{{ card_list.columns or 4 }}">
+      <div class="fr-col-12 fr-col-sm-6 fr-col-lg-{{ card_list.columns or 4 }}">
         {% set card = {
           title: item.data.title,
           title_tag: card_list.title_tag,
-          url: item.url,
+          url: item.url or item.data.url,
           description: item.data.description,
           tags: item.data.tags,
           image: item.data.image,
@@ -19,7 +19,11 @@
           ratio: card_list.ratio_cards,
           black: card_list.black_cards,
           date: item.data.date,
-          show_date: card_list.show_dates
+          show_date: card_list.show_dates,
+          tags_as_badges: card_list.tags_as_badges,
+          detail_end: card_list.details_ends,
+          detail_end_icon: card_list.details_ends_icons,
+          hide_arrow: card_list.hide_arrows
         } %}
         {% include "components/card.njk" %}
       </div>

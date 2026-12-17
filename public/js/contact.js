@@ -1,3 +1,53 @@
+let geoCaptchaReady = false;
+const geoCaptchaConfig = window.__CARTESGOUVFR_DOCS_ENV__ ?? {};
+
+function getGeoCaptchaToken() {
+    return new Promise((resolve, reject) => {
+        const options = {
+            submit: (token) => {
+                geoCaptchaReady = true;
+                resolve(token);
+            },
+            cancel: () => {
+                geoCaptchaReady = true;
+                reject(new Error("GéoCaptcha non résolu"));
+            },
+        };
+        if (geoCaptchaReady) {
+            window.geoCaptcha.launch(options);
+            return;
+        }
+
+        const script = document.createElement("script");
+        const geocaptchaApiBaseUrl = geoCaptchaConfig.geocaptchaApiBaseUrl?.replace(/\/+$/, "");
+        if (!geocaptchaApiBaseUrl) {
+            reject(new Error("L'URL du GéoCaptcha n'est pas configurée."));
+            return;
+        }
+        script.src = `${geocaptchaApiBaseUrl}/lib.js?dsfr=true`;
+        script.async = true;
+        let captchaScript;
+        const fail = (error) => {
+            script.remove();
+            if (captchaScript) {
+                captchaScript.remove();
+            }
+            reject(error);
+        };
+        script.onload = () => {
+            captchaScript = Array.from(document.scripts).find((candidate) => candidate.src.startsWith(`${geocaptchaApiBaseUrl}/captcha`));
+            if (!captchaScript) {
+                fail(new Error("Impossible d'initialiser le GeoCaptcha."));
+                return;
+            }
+            captchaScript.addEventListener("error", () => fail(new Error(`Impossible de charger ${captchaScript.src}`)), { once: true });
+            window.geoCaptcha.captchas.push(options);
+        };
+        script.onerror = () => fail(new Error(`Impossible de charger ${script.src}`));
+        document.head.appendChild(script);
+    });
+}
+
 //remplissage automatique des champs si l'utilisateur est connecté
 fetch(window.location.origin + "/api/users/me", {
     method: "GET",
@@ -15,6 +65,15 @@ fetch(window.location.origin + "/api/users/me", {
 
 //booléen pour la validation du formulaire
 let isFormValid = true;
+let isSendingForm = false;
+
+let firstInvalidField = null;
+
+let setFirstInvalidField = function (inputId) {
+    if (!firstInvalidField) {
+        firstInvalidField = document.getElementById(inputId);
+    }
+};
 
 //Listener pour le nombre de caractères restants du textarea
 document.getElementById("input-message").addEventListener("input", function (e) {
@@ -31,7 +90,7 @@ fetch("https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/alerts.json", 
     let result = await res.json();
     for (let i in result) {
         //si alerte concernant la page nous-ecrire
-        if (result[i].visibility) {
+        if (result[i].visibility.contact) {
             //ajout du HTML de l'alerte
             createAlertHTML(result[i]);
             //gestion de la visibilité et du style de l'alerte
@@ -80,7 +139,10 @@ let createAlertHTML = function (alert) {
 };
 
 //Fonction d'envoie du formulaire
-let sendForm = function () {
+let sendForm = async function () {
+    if (isSendingForm) {
+        return;
+    }
     //récupération des valeurs du formulaire
     let cat = null;
     if (document.getElementsByName("category")[0].checked) {
@@ -94,6 +156,7 @@ let sendForm = function () {
         first_name: document.getElementsByName("first_name")[0].value.trim(),
         last_name: document.getElementsByName("last_name")[0].value.trim(),
         category: cat,
+        request_type: document.getElementsByName("request_type")[0].value,
         organization: document.getElementsByName("organization")[0].value.trim(),
         message: document.getElementsByName("message")[0].value,
         importance: document.getElementsByName("importance")[0].value,
@@ -102,12 +165,34 @@ let sendForm = function () {
     //vérification de la validité du formulaire (met à jour le booléen isFormValid et affiche les messages d'erreurs si nécessaire)
     checkForm(formContent);
 
-    //si le formulaire est valide, on envoie la requête POST vers la route "contact_us"
+    //si le formulaire est valide, on envoie la requête POST vers la route "/api/contact/contact-us"
     if (isFormValid) {
-        document.getElementById("waiting-screen").classList.toggle("hidden");
+        isSendingForm = true;
+        const submitButton = document.getElementById("fr-button-:r22:");
+        submitButton.disabled = true;
         document.title = "Nous écrire | Aide | cartes.gouv.fr";
+        document.getElementById("contact-error").classList.add("hidden");
 
-        fetch(window.location.origin + "/contact_us", {
+        let token;
+        if (geoCaptchaConfig.geocaptchaEnabled) {
+            try {
+                token = await getGeoCaptchaToken();
+            } catch (error) {
+                document.getElementById("contact-error-content").innerText = error.message;
+                document.getElementById("waiting-screen").classList.add("hidden");
+                document.getElementById("contact-error").classList.remove("hidden");
+                isSendingForm = false;
+                submitButton.disabled = false;
+                return;
+            }
+        }
+
+        if (token) {
+            formContent.geocaptchaToken = token;
+        }
+        document.getElementById("waiting-screen").classList.remove("hidden");
+
+        await fetch(window.location.origin + "/api/contact/contact-us", {
             method: "POST",
             headers: {
                 "X-Requested-With": "XMLHttpRequest",
@@ -130,20 +215,26 @@ let sendForm = function () {
             })
             .catch(function (error) {
                 document.getElementById("contact-error-content").innerText = error.message;
-                document.getElementById("waiting-screen").classList.toggle("hidden");
-                document.getElementById("contact-error").classList.toggle("hidden");
+                document.getElementById("waiting-screen").classList.add("hidden");
+                document.getElementById("contact-error").classList.remove("hidden");
+            })
+            .finally(() => {
+                isSendingForm = false;
+                submitButton.disabled = false;
             });
     } else {
         document.title = "Erreur - Nous écrire | Aide | cartes.gouv.fr";
+        firstInvalidField.focus();
     }
 };
 
 //Fonction de vérification de la validité du formulaire
 let checkForm = function (formContent) {
     isFormValid = true;
+    firstInvalidField = null;
     checkMail(formContent.email_contact);
-    checkFirstName(formContent.first_name);
     checkLastName(formContent.last_name);
+    checkFirstName(formContent.first_name);
     checkCategory(formContent.category);
     checkOrganization(formContent.organization);
     checkMessage(formContent.message);
@@ -158,6 +249,7 @@ let checkMail = function (mail) {
     if (!mail || !mail.match(/^[\w-.]+@([\w-]+\.)+[\w-]{2,}$/)) {
         document.getElementById("mail-input-group").classList.toggle("fr-input-group--error");
         document.getElementById("input-mail-messages-group").innerHTML = "<p class='fr-error-text'> Veuillez saisir une adresse électronique valide </p>";
+        setFirstInvalidField("input-mail");
         isFormValid = false;
     }
 };
@@ -171,6 +263,7 @@ let checkFirstName = function (firstName) {
     if (!firstName) {
         document.getElementById("first-name-input-group").classList.toggle("fr-input-group--error");
         document.getElementById("input-first-name-messages-group").innerHTML = "<p class='fr-error-text'> Veuillez saisir votre prénom </p>";
+        setFirstInvalidField("input-first-name");
         isFormValid = false;
     }
 };
@@ -184,6 +277,7 @@ let checkLastName = function (lastName) {
     if (!lastName) {
         document.getElementById("last-name-input-group").classList.toggle("fr-input-group--error");
         document.getElementById("input-last-name-messages-group").innerHTML = "<p class='fr-error-text'> Veuillez saisir votre nom </p>";
+        setFirstInvalidField("input-last-name");
         isFormValid = false;
     }
 };
@@ -196,7 +290,9 @@ let checkCategory = function (category) {
     document.getElementById("fr-fieldset-radio-messages-group").innerHTML = "";
     if (!category) {
         document.getElementById("fr-fieldset-radio-messages-group").classList.toggle("fr-input-group--error");
-        document.getElementById("fr-fieldset-radio-messages-group").innerHTML = "<p class='fr-error-text'> Veuillez choisir une catégorie </p>";
+        document.getElementById("fr-fieldset-radio-messages-group").innerHTML =
+            "<p class='fr-error-text'> Veuillez indiquer si vous êtes un particulier ou un professionnel </p>";
+        setFirstInvalidField("input-category-0");
         isFormValid = false;
     }
 };
@@ -210,6 +306,7 @@ let checkOrganization = function (organization) {
     if (!organization && !document.getElementById("input-category-0").checked) {
         document.getElementById("organization-input-group").classList.toggle("fr-input-group--error");
         document.getElementById("input-organization-messages-group").innerHTML = "<p class='fr-error-text'> Veuillez saisir le nom de votre organisation </p>";
+        setFirstInvalidField("input-organization");
         isFormValid = false;
     }
 };
@@ -224,8 +321,17 @@ let checkMessage = function (message) {
         document.getElementById("message-input-group").classList.toggle("fr-input-group--error");
         document.getElementById("input-message-messages-group").innerHTML =
             "<p class='fr-error-text'> Veuillez saisir une demande d’au moins 10 caractères </p>";
+        setFirstInvalidField("input-message");
         isFormValid = false;
     }
+};
+
+//Affichage de l'information complémentaire pour le signalement d'un contenu illicite
+let onRequestTypeChange = function () {
+    const isIllegal = document.getElementById("select-hint").value === "illegal_content";
+    document.getElementById("select-hint-messages").innerHTML = isIllegal
+        ? "<p class='fr-message fr-message--info'>Veuillez préciser les éléments suivants : nom de la personne physique ou morale signalant le contenu, lien de la page où figure le contenu litigieux, les raisons pour lesquelles le contenu litigieux est illicite</p>"
+        : "";
 };
 
 //Gestion de l'affichage du champ "organisation" en fonction de la catégorie
