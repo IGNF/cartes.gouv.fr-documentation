@@ -12,19 +12,19 @@ summary:
     depth: 1
 ---
 
-## Généralité
+## Généralités
 
 Ce service s’appuie sur le protocole WFS en version 2.0.0.
 
 Il est limité à 30 requêtes/s.
 
-Il permet la récupération d’extraits de bases de données via des requêtes fondées sur des critères et valeurs.
+Il permet la récupération d’extraits de bases de données via des requêtes fondées sur des critères et des valeurs.
 
 Il propose les méthodes suivantes :
 - `GetCapabilities` pour obtenir les métadonnées du service
 - `DescribeFeatureType` pour obtenir la description de la structure d’une donnée
-- `GetFeature` (hits) pour obtenir le nombre d’objets associés à une demande
-- `GetFeature` (results) pour obtenir les objets associés à une demande
+- `GetFeature` (`hits`) pour obtenir le nombre d’objets associés à une demande
+- `GetFeature` (`results`) pour obtenir les objets associés à une demande
 
 <br>
 
@@ -33,7 +33,7 @@ Il propose les méthodes suivantes :
 ## Requête `GetCapabilities`
 
 ```plain
-https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetCapabilities
+{{ urls.public.wfs }}/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetCapabilities
 ```
 
 ---
@@ -41,21 +41,21 @@ https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetCapabilities
 ## Requête `DescribeFeatureType`
 
 ```plain
-https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=DescribeFeatureType&TYPENAMES={classes}&OUTPUTFORMAT={format_de_sortie}
+{{ urls.public.wfs }}/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=DescribeFeatureType&TYPENAMES={classes}&OUTPUTFORMAT={format_de_sortie}
 ```
 
 ---
 
-## Requête `GetFeature` (hits)
+## Requête `GetFeature` (`hits`)
 
 ```plain
-https://data.geopf.fr/wfs/ows?SERVICE=WFS&REQUEST=GetFeature&VERSION=2.0.0&TYPENAMES={classes}&RESULTTYPE=hits
+{{ urls.public.wfs }}/ows?SERVICE=WFS&REQUEST=GetFeature&VERSION=2.0.0&TYPENAMES={classes}&RESULTTYPE=hits
 ```
 
 ---
 
-## Requête `GetFeature` (results)
+## Requête `GetFeature` (`results`)
 
 ```plain
-https://data.geopf.fr/wfs/ows?SERVICE=WFS&TYPENAMES={classes}&REQUEST=GetFeature&VERSION=2.0.0
+{{ urls.public.wfs }}/ows?SERVICE=WFS&TYPENAMES={classes}&REQUEST=GetFeature&VERSION=2.0.0
 ```

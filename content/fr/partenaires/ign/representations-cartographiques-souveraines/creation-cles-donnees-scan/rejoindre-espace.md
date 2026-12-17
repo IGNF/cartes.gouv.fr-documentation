@@ -1,13 +1,13 @@
 ---
-title: SCAN OACI - Demande d'accès aux données
-description: Guide pour demander l'accès aux données SCAN OACI
+title: SCAN OACI - Demande d’accès aux données
+description: Guide pour demander l’accès aux données SCAN OACI
 eleventyNavigation:
-    key: SCAN OACI - Demande d'accès aux données
+    key: SCAN OACI - Demande d’accès aux données
     order: 5
 pictogram: document/archive.svg
 ---
 
-Depuis votre **tableau de bord**, cliquez sur **« Mes entrepôts »**.
+Depuis votre **« Tableau de bord »**, cliquez sur **« Mes entrepôts »**.
 
 ![Mes données](/img/partenaires/ign/representations-cartographiques-souveraines/creation-cles-donnees-scan/rejoindre-espace/01_mes-donnees.png){.fr-responsive-img .frx-border-img .frx-img-contained}
 
@@ -19,7 +19,7 @@ Cliquez ensuite sur **« Rejoindre un entrepôt existant »**.
 
 ![Rejoindre un entrepôt existant](/img/partenaires/ign/representations-cartographiques-souveraines/creation-cles-donnees-scan/rejoindre-espace/03_entrepot-existant.png){.fr-responsive-img .frx-border-img .frx-img-contained}
 
-Dans la liste, **« Communauté d’usage des données SCAN OACI sous licence »**, puis cliquez sur le bouton **« Rejoindre »**.
+Dans la liste, sélectionnez **« Communauté d’usage des données SCAN OACI sous licence »**, puis cliquez sur le bouton **« Rejoindre »**.
 
 ![Rejoindre la communauté](/img/partenaires/ign/representations-cartographiques-souveraines/creation-cles-donnees-scan/rejoindre-espace/04_rejoindre-communaute.png){.fr-responsive-img .frx-border-img .frx-img-contained}
 
@@ -35,6 +35,6 @@ Pour afficher l’ensemble des données de la **« Communauté d’usage des do
 
 ![Mes clés d’accès](/img/partenaires/ign/representations-cartographiques-souveraines/creation-cles-donnees-scan/rejoindre-espace/07_mes-cles-acces.png){.fr-responsive-img .frx-border-img .frx-img-contained}
 
-Rendez-vous ensuite dans **« Mes permissions »**. La liste des ressources pour un usage **professionnel** ou **associatif** des données **SCAN OACI**.
+Rendez-vous ensuite dans **« Mes permissions »**. La liste des ressources pour un usage **professionnel** ou **associatif** des données **SCAN OACI** s’affiche.
 
 ![Permissions actives](/img/partenaires/ign/representations-cartographiques-souveraines/creation-cles-donnees-scan/rejoindre-espace/08_permissions-actives.png){.fr-responsive-img .frx-border-img .frx-img-contained}

@@ -6,6 +6,6 @@ module.exports = {
         },
     ],
     eleventyNavigation: {
-        parent: "Création de clés adaptées aux données SCAN",
+        parent: "Accès aux Données Cartes et SCAN OACI",
     },
 };
