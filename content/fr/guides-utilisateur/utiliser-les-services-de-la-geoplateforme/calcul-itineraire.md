@@ -21,7 +21,7 @@ pictogram: system/system.svg
 
 L’API de calcul d’itinéraire de la Géoplateforme permet d’obtenir un itinéraire entre deux points selon un profil de parcours particulier.
 
-Son usage est limité à 5 requêtes par seconde depuis une même adresse IP.
+Son usage est limité à 10 requêtes par seconde depuis une même adresse IP.
 
 Le calcul peut être paramétré, en fonction du besoin, selon plusieurs options détaillées :
 - la méthode de calcul : chemin le plus court ou le plus rapide
@@ -31,7 +31,7 @@ Le calcul peut être paramétré, en fonction du besoin, selon plusieurs options
 
 <br>
 
-Les données de référence utilisées au sein du service de calcul d’itinéraire proviennent du réseau routier et des tables de non communications de la base de données BD TOPO® de l’IGN.
+Les données de référence utilisées au sein du service de calcul d’itinéraire proviennent du réseau routier et des tables de non-communications de la base de données BD TOPO® de l’IGN.
 
 L’API est interrogeable en méthodes `GET` et `POST`.
 
@@ -166,7 +166,7 @@ Le nouveau mode de calcul des vitesses (septembre 2023) s’inspire très largem
         ["Nature = « Chemin »", "1"],
         ["Importance = 6", "10"],
         ["Largeur de chaussée < 2,9 et ≠ 0,0 et non null", "10"],
-        ["Intersecte un objet Equipement de transport de Nature = « Péage »", "50"],
+        ["Intersecte un objet Équipement de transport de Nature = « Péage »", "50"],
         ["Partage un point ou est à moins de 0,2 m d’un objet Point du réseau de Nature = « Passage à niveau »", "50"],
         ["Nature = « Type autoroutier » et Classement administratif = « Autoroute », Importance = 1 et Urbain = faux", "125"],
         ["Nature = « Type autoroutier » et Classement administratif = « Autoroute », Importance = 1 et Urbain = vrai", "100"],
@@ -232,7 +232,7 @@ Le centroïde de chaque objet est ensuite pondéré par la hauteur du bâti (en 
 
 La vitesse brute est diminuée de cette pénalité : vitesse moyenne = vitesse brute * (1 - pénalité).
 
-La valeur est enfin arrondie à 5 km/h supérieur pour les objets d’importance 1 à 4, et à 5 km/h inférieur pour les objets d’importance 5.
+La valeur est enfin arrondie aux 5 km/h supérieur pour les objets d’importance 1 à 4, et à 5 km/h inférieur pour les objets d’importance 5.
 
 {{ component("table", {
     title: "Calcul des pénalités cumulées",
@@ -242,9 +242,9 @@ La valeur est enfin arrondie à 5 km/h supérieur pour les objets d’importanc
         ["Densité", "Le point médian intersecte la zone de densité « centre dense »","30 %"],
         ["Densité", "Le point médian intersecte la zone de densité « hyper-centre »","40 %"],
         ["Passage protégé", "Le tronçon est à moins de 80 m d’une « Zone d’activité ou d’intérêt » de Nature = « Enseignement primaire » ou « Collège » ou « Mairie » ou Nature détaillée = « Crèche » ET urbain = Vrai OU intersecte les zones de densité « centre dense » ou « zone habitée » ET n’intersecte pas la zone de densité « hyper-centre »", "15 %"],
-        ["Longueur", "Tronçon dont la longueur est inférieure ou égale à 80 m ET dont la nature est différente de « Route empierrée », « chemin » et « sentier » ET possède à ses deux sommets 3 liens ou plus avec des tronçons de nature différentes de « Route empierrée », « chemin » et « sentier ».", "(80 - longueur) / 4"],
-        ["Relance ronds-points proches (tronçons connexes)", "La longueur inférieure à 300 m ET le tronçon touche 2 tronçons de Nature = « Rond-point »", "Arrondi entier le plus proche (300 - longueur) / 5 (coût maximum : 60 %)"],
-        ["Relance ronds-points proches (tronçons connexes)", "La longueur inférieure à 300 m ET le tronçon touche 4 tronçons de Nature = « Rond-point »", "Arrondi entier le plus proche (300 - longueur) / 7,5 (coût maximum : 40 %)"],
+        ["Longueur", "Tronçon dont la longueur est inférieure ou égale à 80 m ET dont la nature est différente de « Route empierrée », « chemin » et « sentier » ET possède à ses deux sommets 3 liens ou plus avec des tronçons de nature différente de « Route empierrée », « chemin » et « sentier ».", "(80 - longueur) / 4"],
+        ["Relance ronds-points proches (tronçons connexes)", "La longueur est inférieure à 300 m ET le tronçon touche 2 tronçons de Nature = « Rond-point »", "Arrondi entier le plus proche (300 - longueur) / 5 (coût maximum : 60 %)"],
+        ["Relance ronds-points proches (tronçons connexes)", "La longueur est inférieure à 300 m ET le tronçon touche 4 tronçons de Nature = « Rond-point »", "Arrondi entier le plus proche (300 - longueur) / 7,5 (coût maximum : 40 %)"],
         ["Sinuosité", "Longueur du tronçon / distance entre les 2 extrémités ≥ 1,25", "20 %"],
         ["Sinuosité", "Longueur du tronçon / distance entre les 2 extrémités ≥ 1,05", "10 %"],
         ["Stop", "La longueur du tronçon < 300 m hors Nature « Bretelle ». Si un tronçon d’importance 3 touche un seul tronçon d’importance 1 ou 2", "Arrondi entier le plus proche (300 - longueur) / 3,75 (coût maximum : 80 %)"],

@@ -13,7 +13,7 @@ image:
 
 Outiller la Nation pour comprendre son territoire à l’heure des grands bouleversements environnementaux et numériques : telle est la raison d’être de l’IGN, le cartographe du service public.
 
-Opérateur data placé sous la tutelle du ministère chargé de l’écologie et de la forêt et engagé auprès des décideurs publics, l’Institut a la capacité de produire des données d’analyse territoriale en appui à l’ensemble des politiques publiques. Parce que lire le territoire, c’est déjà passer à l’action !
+Opérateur data placé sous la tutelle du ministère chargé de l’écologie et de la forêt et engagé auprès des décideurs publics, l’institut a la capacité de produire des données d’analyse territoriale en appui à l’ensemble des politiques publiques. Parce que lire le territoire, c’est déjà passer à l’action !
 
 ### Accédez à des données de référence fiables et ouvertes
 
@@ -29,11 +29,11 @@ L’IGN produit en continu des bases de données souveraines accessibles à tous
 
 Ces données constituent un socle commun d’information géographique utile pour vos diagnostics territoriaux, vos politiques publiques et outils numériques.
 
-### Faites produire des référentiels cartographiques sur mesure pour vos politiques publique
+### Faites produire des référentiels cartographiques sur mesure pour vos politiques publiques
 
 L’IGN conçoit des référentiels de données métier, réalisés pour répondre aux enjeux de politiques sectorielles comme par exemple :
 - le référentiel des parcelles agricoles (RPG) pour les financements PAC
-- un modèle 3D de la France par LiDAR pour la prévention des risques ou la connaissance des ressources forestières notamment
+- un modèle 3D de la France par lidar pour la prévention des risques ou la connaissance des ressources forestières notamment
 - une carte d’occupation du sol à grande échelle (OCS-GE) pour le suivi de l’artificialisation des sols
 
 <br>
@@ -42,13 +42,13 @@ Ces productions à façon sont construites en partenariat avec les acteurs publi
 
 ### Utilisez la carte dans vos politiques publiques
 
-La carte est un outil puissant pour partager une vision, faciliter le dialogue ou rendre l’information accessible aux citoyens. Pour vous permettre d’en exploiter tout le potentiel, l’IGN met à votre disposition des données cartographiques ( comme PLAN IGN et des SCAN) et des outils et applicatifs pour produire vos cartes comme macarte.ign.fr ou pour explorer le territoire comme l’application Cartes IGN.
+La carte est un outil puissant pour partager une vision, faciliter le dialogue ou rendre l’information accessible aux citoyens. Pour vous permettre d’en exploiter tout le potentiel, l’IGN met à votre disposition des données cartographiques (comme PLAN IGN et des SCAN) et des outils et applicatifs pour produire vos cartes comme macarte.ign.fr ou pour explorer le territoire comme l’application Cartes IGN.
 
-### Nos partis-pris
+### Nos partis pris
 
 #### Investir dans les technologies
 
-Satellites, avions, drones, radar, LiDAR, autant d’outils qui embrassent le monde avec une résolution et une fréquence toujours plus grande. L’intelligence artificielle multiplie le potentiel de combinaison de ces sources pour révéler des phénomènes complexes et ouvre la voie à un jumeau numérique de la France.
+Satellites, avions, drones, radar, lidar, autant d’outils qui embrassent le monde avec une résolution et une fréquence toujours plus grandes. L’intelligence artificielle multiplie le potentiel de combinaison de ces sources pour révéler des phénomènes complexes et ouvre la voie à un jumeau numérique de la France.
 
 #### Maîtriser la souveraineté des données
 
@@ -56,7 +56,7 @@ Satellites, avions, drones, radar, LiDAR, autant d’outils qui embrassent le mo
 
 #### Agir en commun
 
-L’IGN est un établissement public. Ses données de référence et leur représentation sont en open data. Au-delà, l’institut veut favoriser de véritables communs numériques co-produits par les acteurs citoyens, publics, associatifs et privés. Par ailleurs, son réseau Datalliance allie le meilleur des technologies et capacités des secteurs publics et privés, afin de développer ensemble des solutions technologiques pour la transition écologique.
+L’IGN est un établissement public. Ses données de référence et leur représentation sont en open data. Au-delà, l’institut veut favoriser de véritables communs numériques coproduits par les acteurs citoyens, publics, associatifs et privés. Par ailleurs, son réseau Datalliance allie le meilleur des technologies et capacités des secteurs publics et privés, afin de développer ensemble des solutions technologiques pour la transition écologique.
 
 :::info Pour nous contacter
 Une seule adresse : <contact.geoservices@ign.fr>

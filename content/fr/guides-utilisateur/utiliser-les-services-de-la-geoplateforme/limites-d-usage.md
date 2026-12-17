@@ -19,7 +19,7 @@ summary:
 
 Pour certaines API, une limite d’usage fixée en nombre de requêtes par seconde et par IP est mise en place.
 
-Ce mécanisme, dit de « rate limiting », concerne la plupart des API de la Géoplateforme à l’exception notable de l’API « Diffusion d’images tuilées WMTS » et son pendant « Diffusion de tuiles vectorielles TMS ». Il a pour objectif de garantir les engagements de disponibilité des API, en bloquant les usages individuels les plus massifs qui seraient susceptibles de mettre à mal l’infrastructure.
+Ce mécanisme, dit de « rate limiting », concerne la plupart des API de la Géoplateforme à l’exception notable de l’API « Diffusion d’images tuilées WMTS » et de son pendant « Diffusion de tuiles vectorielles TMS ». Il a pour objectif de garantir les engagements de disponibilité des API, en bloquant les usages individuels les plus massifs qui seraient susceptibles de mettre à mal l’infrastructure.
 
 Lorsqu’une IP sollicite une API au-delà de la limite d’usage fixée :
 - Une erreur HTML 429 (Too Many Requests) est envoyée en réponse à toute requête ;
@@ -41,7 +41,7 @@ Les limites d’usage fixées sont les suivantes :
         ["Diffusion d’images WMS-Raster", "40 requêtes/s"],
         ["Diffusion d’images WMS-Vecteur", "50 requêtes/s"],
         ["Diffusion d’objets WFS", "30 requêtes/s"],
-        ["Téléchargement", "10 requêtes/s"],
+        ["Téléchargement", "5 requêtes/5 s avec bannissement de 5 minutes"],
         ["Téléchargement partiel", "200 requêtes/s"],
         ["Découverte des métadonnées CSW", "15 requêtes/s"],
         ["Géocodage", "50 requêtes/s"],
@@ -65,7 +65,7 @@ Prenons l’exemple du géocodage d’un fichier de 1 000 lignes au moyen d’u
 
 Si le script sollicite l’API de géocodage sans précaution particulière, avec une fréquence qui dépasse la limite d’usage de 50 requêtes par seconde et par IP, alors :
 - Les 50 premiers appels sont traités normalement ;
-- Le 51ème appel et les suivants sont bloqués tant que le script continue à solliciter l’API de géocodage au-delà de la limite de 50 requêtes par seconde et que le délai de 5 secondes qui s’en suit n’est pas écoulé.
+- Le 51ᵉ appel et les suivants sont bloqués tant que le script continue à solliciter l’API de géocodage au-delà de la limite de 50 requêtes par seconde et que le délai de 5 secondes qui s’en suit n’est pas écoulé.
 
 <br>
 
