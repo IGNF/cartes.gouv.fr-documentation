@@ -1,6 +1,6 @@
 ---
 title: FAQ - Accès et licences
-description: Des réponses à vos questions autour de l’accès et des conditions de licence des données SCAN 25®, SCAN 100® et SCAN OACI
+description: Des réponses à vos questions autour de l’accès et des conditions de licence des données SCAN 25®, SCAN 100® et SCAN OACI
 eleventyNavigation:
     key: FAQ - Accès et licences
     order: 1
@@ -32,7 +32,7 @@ Vous ne savez pas quelle clé vous utilisez ? Vérifiez si vos outils utilisent
 
 ##### Quelles données sont concernées par les nouvelles conditions de licence ?
 
-Les nouvelles conditions générales de licence **« Données Cartes »** couvrent les données SCAN 25® et SCAN 100®, ainsi que les flux « Cartes IGN », « Carte TOPO 25 » et « Sentiers de randonnée balisés ».
+Les nouvelles conditions générales de licence **« Données Cartes »** couvrent les données SCAN 25® et SCAN 100®, ainsi que les flux « Cartes IGN », « Carte TOPO 25 » et « Sentiers de randonnée balisés ».
 
 La mise à disposition du flux « Sentiers de randonnée balisés » dans l’offre est prévue courant 2027.
 

@@ -67,8 +67,8 @@ Les ressources PLAN IGN J+1 (GEOGRAPHICALGRIDSYSTEMS.MAPS.BDUNI.J1 services WMS-
     headers: ["Donnée", "Nom technique", "Service", "Thématique", "Édition ou emprise"],
     data: [
         ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-100" target="_blank" rel="noopener noreferrer" title="SCAN 100 - ouvre une nouvelle fenêtre">Cartes IGN</a>', "GEOGRAPHICALGRIDSYSTEMS.MAPS", "WMS-Raster et WMTS", "clé spécifique", "D974 - 2026-06"],
-        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-100" target="_blank" rel="noopener noreferrer" title="SCAN 100 - ouvre une nouvelle fenêtre">SCAN 100®</a>', "SCAN100_PYR-JPEG_WLD_WM", "WMS-Raster", "clé spécifique", "D974 - 2026-06"],
-        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-100" target="_blank" rel="noopener noreferrer" title="SCAN 100 - ouvre une nouvelle fenêtre">SCAN 100®</a>', "SCAN100_PYR-JPEG_WLD_WM_WMTS_3D", "WMTS", "clé spécifique", "D974 - 2026-06"]
+        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-100" target="_blank" rel="noopener noreferrer" title="SCAN 100 - ouvre une nouvelle fenêtre">SCAN 100®</a>', "SCAN100_PYR-JPEG_WLD_WM", "WMS-Raster", "clé spécifique", "D974 - 2026-06"],
+        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-100" target="_blank" rel="noopener noreferrer" title="SCAN 100 - ouvre une nouvelle fenêtre">SCAN 100®</a>', "SCAN100_PYR-JPEG_WLD_WM_WMTS_3D", "WMTS", "clé spécifique", "D974 - 2026-06"]
     ]
 }) }}
 

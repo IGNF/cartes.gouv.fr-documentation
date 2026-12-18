@@ -39,7 +39,7 @@ Dans ce **[document](https://data.geopf.fr/annexes/ressources/capabilities/servi
         ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_MNS-CORREL" target="_blank" rel="noopener noreferrer" title="MNS Correl - ouvre une nouvelle fenêtre">MNS Correl</a>', "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES.MNS", "WMTS", "altimétrie", "D022 - 2026"],
         ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_PLAN-IGN" target="_blank" rel="noopener noreferrer" title="PLAN IGN - ouvre une nouvelle fenêtre">Plan IGN</a>', "PLAN.IGN", "TMS", "cartes", "FXX + DROM - Édition septembre 2026"],
         ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_PLAN-IGN" target="_blank" rel="noopener noreferrer" title="PLAN IGN - ouvre une nouvelle fenêtre">Plan IGN</a>', "GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2", "WMS-Raster et WMTS", "cartes", "FXX + DROM - Édition septembre 2026"],
-        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-25" target="_blank" rel="noopener noreferrer" title="SCAN 25® - ouvre une nouvelle fenêtre">Graphe de mosaïquage SCAN 25®</a>', "GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN25.GRAPHE-MOSAIQUAGE", "WFS et WMS-Vecteur", "cartes", "FXX - Édition septembre 2026"],
+        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-25" target="_blank" rel="noopener noreferrer" title="SCAN 25® - ouvre une nouvelle fenêtre">Graphe de mosaïquage SCAN 25®</a>', "GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN25.GRAPHE-MOSAIQUAGE", "WFS et WMS-Vecteur", "cartes", "FXX - Édition septembre 2026"],
         ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_OCS-GE-ARTIFICIALISATION" target="_blank" rel="noopener noreferrer" title="OCS GE ARTIFICIALISATION - ouvre une nouvelle fenêtre">OCS GE Artificialisation</a>', "OCSGE.ARTIF.2024-2026", "WMS-Raster et WMTS", "ocsge-ng", "D009, D032, D046, D055, D057, D059, D064, D081, D082"],
         ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_OCS-GE" target="_blank" rel="noopener noreferrer" title="OCS GE - ouvre une nouvelle fenêtre">OCS GE Construction</a>', "OCSGE.CONSTRUCTION.2024-2026", "WMS-Raster et WMTS", "ocsge-ng", "D009, D032, D046, D055, D057, D059, D064, D081, D082"],
         ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_OCS-GE" target="_blank" rel="noopener noreferrer" title="OCS GE - ouvre une nouvelle fenêtre">OCS GE Couverture</a>', "OCSGE.COUVERTURE.2024-2026", "WMS-Raster et WMTS", "ocsge-ng", "D009, D032, D046, D055, D057, D059, D064, D081, D082"],
@@ -72,10 +72,10 @@ Les ressources PLAN IGN J+1 (GEOGRAPHICALGRIDSYSTEMS.MAPS.BDUNI.J1 services WMS-
 {{ component("table", {
     headers: ["Donnée", "Nom technique", "Service", "Thématique", "Édition ou emprise"],
     data: [
-        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-25" target="_blank" rel="noopener noreferrer" title="SCAN 25® - ouvre une nouvelle fenêtre">SCAN 25®</a>', "SCAN25TOUR_PYR-JPEG_WLD_WM", "WMS-Raster", "clé personnelle", "France métropolitaine - 2026-09"],
-        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-25" target="_blank" rel="noopener noreferrer" title="SCAN 25® - ouvre une nouvelle fenêtre">SCAN 25®</a>', "GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN25TOUR", "WMTS", "clé personnelle", "France métropolitaine - 2026-09"],
-        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-25" target="_blank" rel="noopener noreferrer" title="SCAN 25® - ouvre une nouvelle fenêtre">Cartes IGN</a>', "GEOGRAPHICALGRIDSYSTEMS.MAPS", "WMS-Raster et WMTS", "clé personnelle", "France métropolitaine - 2026-09"],
-        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-25" target="_blank" rel="noopener noreferrer" title="SCAN 25® - ouvre une nouvelle fenêtre">SCAN 25® Lambert-93</a>', "GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN25TOUR.L93", "WMTS", "clé personnelle", "France métropolitaine - 2026-09"]
+        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-25" target="_blank" rel="noopener noreferrer" title="SCAN 25® - ouvre une nouvelle fenêtre">SCAN 25®</a>', "SCAN25TOUR_PYR-JPEG_WLD_WM", "WMS-Raster", "clé personnelle", "France métropolitaine - 2026-09"],
+        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-25" target="_blank" rel="noopener noreferrer" title="SCAN 25® - ouvre une nouvelle fenêtre">SCAN 25®</a>', "GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN25TOUR", "WMTS", "clé personnelle", "France métropolitaine - 2026-09"],
+        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-25" target="_blank" rel="noopener noreferrer" title="SCAN 25® - ouvre une nouvelle fenêtre">Cartes IGN</a>', "GEOGRAPHICALGRIDSYSTEMS.MAPS", "WMS-Raster et WMTS", "clé personnelle", "France métropolitaine - 2026-09"],
+        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-25" target="_blank" rel="noopener noreferrer" title="SCAN 25® - ouvre une nouvelle fenêtre">SCAN 25® Lambert-93</a>', "GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN25TOUR.L93", "WMTS", "clé personnelle", "France métropolitaine - 2026-09"]
     ]
 }) }}
 
@@ -121,7 +121,7 @@ Les ressources PLAN IGN J+1 (GEOGRAPHICALGRIDSYSTEMS.MAPS.BDUNI.J1 services WMS-
 {{ component("table", {
     headers: ["Donnée", "Zone", "Édition"],
     data: [
-        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-25" target="_blank" rel="noopener noreferrer" title="SCAN 25® - ouvre une nouvelle fenêtre">SCAN 25®</a>', "France métropolitaine", "2026-09"]
+        ['<a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-25" target="_blank" rel="noopener noreferrer" title="SCAN 25® - ouvre une nouvelle fenêtre">SCAN 25®</a>', "France métropolitaine", "2026-09"]
     ]
 }) }}
 
