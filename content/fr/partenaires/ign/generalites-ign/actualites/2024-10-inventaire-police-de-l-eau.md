@@ -32,7 +32,7 @@ Différents produits co-réalisés et/ou diffusés par l’IGN représentent le 
 - La [BD TOPO®](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO)
 - Les cours d’eau [BCAE](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BCAE)
 - La [BD TOPAGE®](https://www.data.gouv.fr/fr/datasets/bd-topage-r/)
-- Le [SCAN 25®](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-25)
+- Le [SCAN 25®](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-25)
 - [PLAN IGN](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_PLAN-IGN)
 
 <br>
@@ -100,11 +100,11 @@ Il est important de noter que l’information représentée sur la carte au 1 :
 
 <br>
 
-Depuis 2020, certains thèmes du SCAN 25® ont été mis à jour indépendamment de la carte papier mais pas l’hydrographie. Un changement des méthodes et logiciels de production est actuellement en cours de mise en œuvre permettant des mises à jour plus fréquentes du SCAN 25® et ayant comme référence la BD TOPO®. Le thème hydrographique en bénéficiera.
+Depuis 2020, certains thèmes du SCAN 25® ont été mis à jour indépendamment de la carte papier mais pas l’hydrographie. Un changement des méthodes et logiciels de production est actuellement en cours de mise en œuvre permettant des mises à jour plus fréquentes du SCAN 25® et ayant comme référence la BD TOPO®. Le thème hydrographique en bénéficiera.
 
-{% imageContent "/img/partenaires/ign/generalites/actualites/2024-10-inventaire-police-de-l-eau/07-scan25.png", "SCAN 25®", "SCAN 25® - secteur de St-Même-le-Tenu" %}
+{% imageContent "/img/partenaires/ign/generalites/actualites/2024-10-inventaire-police-de-l-eau/07-scan25.png", "SCAN 25®", "SCAN 25® - secteur de St-Même-le-Tenu" %}
 
-{% imageContent "/img/partenaires/ign/generalites/actualites/2024-10-inventaire-police-de-l-eau/08-superpostion-scan25-bdtopo.png", "Superposition du SCAN 25® et de la BD TOPO®", "Superposition du SCAN 25® et du réseau hydrographique de la BD TOPO® - même secteur" %}
+{% imageContent "/img/partenaires/ign/generalites/actualites/2024-10-inventaire-police-de-l-eau/08-superpostion-scan25-bdtopo.png", "Superposition du SCAN 25® et de la BD TOPO®", "Superposition du SCAN 25® et du réseau hydrographique de la BD TOPO® - même secteur" %}
 
 :::info Zoom sur les ZNT (Zone de non traitement) point d’eau
 Une zone non traitée (ZNT) doit être mise en place à proximité des points d’eau, en application de l’arrêté interministériel du 4 mai 2017. Elle correspond aux distances minimales sans application de produits phytopharmaceutiques (PPP) que les agriculteurs doivent respecter, en fonction des règles fixées par l’autorisation de mise sur le marché (AMM) du PPP et du matériel utilisé pour leur pulvérisation. Cette ZNT a pour objectif de limiter la pollution de l’eau due au transfert de produits par dérive de pulvérisation. Les points d’eau, incluant les cours d’eau définis à l’article L. 215-7-1 du Code de l’environnement ainsi que les éléments du réseau hydrographique figurant sur les cartes au 1 : 25 000 de l’IGN, à considérer pour l’application de la ZNT, sont définis par arrêté préfectoral.

@@ -36,7 +36,7 @@ date: 2025-09-02
 {{ component("table", {
     headers: ["Donnée", "Nom technique", "Service", "Thématique", "Édition ou emprise"],
     data: [
-        ['SCAN 100®', 'IGNF_CARTES_SCAN-100', 'WMTS, WMS-Raster', 'cartes', 'N/A']
+        ['SCAN 100®', 'IGNF_CARTES_SCAN-100', 'WMTS, WMS-Raster', 'cartes', 'N/A']
     ]
 }) }}
 

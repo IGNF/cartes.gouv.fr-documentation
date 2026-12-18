@@ -1,18 +1,18 @@
 ---
-title: Évolution des conditions d’accès aux données numériques de cartographie IGN (SCAN 25® et SCAN 100®)
-description: À compter du 1ᵉʳ avril 2027, l’IGN fait évoluer les conditions de tarification et de licence applicables aux données SCAN 25® et SCAN 100® ainsi qu’aux flux « Cartes IGN » et « Carte TOPO 25 ».
+title: Évolution des conditions d’accès aux données numériques de cartographie IGN (SCAN 25® et SCAN 100®)
+description: À compter du 1ᵉʳ avril 2027, l’IGN fait évoluer les conditions de tarification et de licence applicables aux données SCAN 25® et SCAN 100® ainsi qu’aux flux « Cartes IGN » et « Carte TOPO 25 ».
 tags:
     - Cartes
     - Évolution
 eleventyNavigation:
-    key: Évolution des conditions d’accès aux données numériques de cartographie IGN (SCAN 25® et SCAN 100®)
+    key: Évolution des conditions d’accès aux données numériques de cartographie IGN (SCAN 25® et SCAN 100®)
     order: -20261217
 date: 2026-12-17
 ---
 
 {% from "components/component.njk" import component with context %}
 
-À compter du **1ᵉʳ avril 2027**, l’IGN fait évoluer les conditions de tarification et de licence applicables aux données **SCAN 25® et SCAN 100® ainsi qu’aux flux « Cartes IGN » et « Carte TOPO 25 »**.
+À compter du **1ᵉʳ avril 2027**, l’IGN fait évoluer les conditions de tarification et de licence applicables aux données **SCAN 25® et SCAN 100® ainsi qu’aux flux « Cartes IGN » et « Carte TOPO 25 »**.
 
 Cette évolution traduit une volonté **d’adapter le modèle aux nouveaux usages numériques**, de mieux encadrer la rediffusion des données et de prendre en compte l’évolution de l’écosystème de la randonnée et de la cartographie numérique.
 
@@ -20,21 +20,21 @@ L’évolution des pratiques des éditeurs d’applications, notamment à l’in
 
 Les conditions de [tarification]({{ urls.annexes }}/ressources/documentation/bareme_scans.pdf) et de [licence]({{ urls.annexes }}/ressources/documentation/conditions-de-licence.pdf) actuelles restent applicables jusqu’au 1ᵉʳ Avril 2027.
 
-{% imageContent "/img/partenaires/ign/generalites/actualites/2026-12-licence-scan-25-scan-100/00-2026-12-licence-scan-25-scan100.png", "SCAN 25® Brinon-sur-Sauldre (18)" %}
+{% imageContent "/img/partenaires/ign/generalites/actualites/2026-12-licence-scan-25-scan-100/00-2026-12-licence-scan-25-scan100.png", "SCAN 25® Brinon-sur-Sauldre (18)" %}
 
 ---
 
 ### Données numériques de cartographie IGN : de quoi parle-t-on ?
 
 Ce terme regroupe l’ensemble des données numériques cartographiques contenant des données tierces non libres. Il s’agit de :
-- La donnée [SCAN 25®]({{ urls.rechercher_une_donnee }}/dataset/IGNF_SCAN-25)
-- La donnée [SCAN 100®]({{ urls.rechercher_une_donnee }}/dataset/IGNF_SCAN-100)
-- La pyramide multi-échelle [Cartes IGN]({{ urls.explorer_les_cartes }}/?c=3.749746,44.096017&z=10&l=GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN25TOUR$GEOPORTAIL:OGC:WMTS(1;1;0;0),GEOGRAPHICALGRIDSYSTEMS.MAPS$GEOPORTAIL:OGC:WMTS(2;1;1;0)&permalink=yes) composée notamment des données SCAN 25® et SCAN 100®
-- La pyramide multi-échelle [Carte TOPO 25]({{ urls.explorer_les_cartes }}/?c=3.749746,44.096017&z=10&l=GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN25TOUR$GEOPORTAIL:OGC:WMTS(2;1;1;0),GEOGRAPHICALGRIDSYSTEMS.MAPS$GEOPORTAIL:OGC:WMTS(1;1;1;0)&permalink=yes) composée de la donnée SCAN 25® adaptée à différentes échelles de visualisation
+- La donnée [SCAN 25®]({{ urls.rechercher_une_donnee }}/dataset/IGNF_SCAN-25)
+- La donnée [SCAN 100®]({{ urls.rechercher_une_donnee }}/dataset/IGNF_SCAN-100)
+- La pyramide multi-échelle [Cartes IGN]({{ urls.explorer_les_cartes }}/?c=3.749746,44.096017&z=10&l=GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN25TOUR$GEOPORTAIL:OGC:WMTS(1;1;0;0),GEOGRAPHICALGRIDSYSTEMS.MAPS$GEOPORTAIL:OGC:WMTS(2;1;1;0)&permalink=yes) composée notamment des données SCAN 25® et SCAN 100®
+- La pyramide multi-échelle [Carte TOPO 25]({{ urls.explorer_les_cartes }}/?c=3.749746,44.096017&z=10&l=GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN25TOUR$GEOPORTAIL:OGC:WMTS(2;1;1;0),GEOGRAPHICALGRIDSYSTEMS.MAPS$GEOPORTAIL:OGC:WMTS(1;1;1;0)&permalink=yes) composée de la donnée SCAN 25® adaptée à différentes échelles de visualisation
 
 <br>
 
-Cette offre sera enrichie de la donnée « sentiers de randonnée balisés » qui correspond à la diffusion en tuiles vectorielles des tracés balisés présents sur le SCAN 25® et le SCAN 100® ([en savoir plus](../2026-07-plan-ign-hd-et-sentiers/)).
+Cette offre sera enrichie de la donnée « sentiers de randonnée balisés » qui correspond à la diffusion en tuiles vectorielles des tracés balisés présents sur le SCAN 25® et le SCAN 100® ([en savoir plus](../2026-07-plan-ign-hd-et-sentiers/)).
 
 ---
 
@@ -78,7 +78,7 @@ Le nouveau barème est le suivant :
 
 <br>
 
-Redevance forfaitaire pour une utilisation du SCAN 25® et/ou du SCAN 100® en local avec génération de flux privés : 120 000 euros HT/an.
+Redevance forfaitaire pour une utilisation du SCAN 25® et/ou du SCAN 100® en local avec génération de flux privés : 120 000 euros HT/an.
 
 La consommation de données est comptabilisée pour chaque permission accordée par l’IGN. Une permission correspond à un droit d’accès aux données, attribué à un utilisateur identifié par son adresse électronique, pour un site ou une application donnée. Une même permission peut être associée à plusieurs clés d’accès. Ces clés permettent d’accéder aux ressources en streaming ou en téléchargement. La consommation est suivie à l’échelle de la permission, quel que soit le nombre de clés qui lui sont associées.
 
@@ -88,7 +88,7 @@ La consommation de données est comptabilisée pour chaque permission accordée 
 
 Le forfait annuel « téléchargement hors connexion » autorise le licencié à proposer une offre à son utilisateur final permettant de télécharger sur son applicatif des données Cartes pour être utilisées en mode hors connexion réseau. La durée maximale de stockage de la donnée est de 1 an.
 
-Resté stable depuis plus de 8 ans, le tarif passe de **6 € HT à 7 € HT par utilisateur ayant téléchargé la donnée au moins une fois sur une année et 2 € HT par utilisateur ayant téléchargé la Donnée au moins une fois sur le mois**.
+Resté stable depuis plus de 8 ans, le tarif passe de **6 € HT par abonnement souscrit à 7 € HT par utilisateur ayant téléchargé la donnée au moins une fois sur une année et 2 € HT par utilisateur ayant téléchargé la Donnée au moins une fois sur le mois**.
 
 ---
 
@@ -96,13 +96,13 @@ Resté stable depuis plus de 8 ans, le tarif passe de **6 € HT à 7 € HT p
 
 Le troisième forfait concerne notamment les acteurs qui proposent des données de cartographie numérique **préchargées sur un support**, ou qui permettent à leurs utilisateurs de télécharger des lots de données.
 
-Ce forfait concerne uniquement les données SCAN 25® et SCAN 100®. Les données disponibles exclusivement sous forme de flux, comme certaines composantes de la pyramide cartographique et les sentiers de randonnée balisés, ne sont pas concernées par ce mode d’exploitation.
+Ce forfait concerne uniquement les données SCAN 25® et SCAN 100®. Les données disponibles exclusivement sous forme de flux, comme certaines composantes de la pyramide cartographique et les sentiers de randonnée balisés, ne sont pas concernées par ce mode d’exploitation.
 
 ---
 
 ###  Un nouveau forfait pour encadrer la rediffusion des données
 
-Une nouveauté apparaît avec le forfait **« téléchargement seul et commercialisation de services web »**. Il s’adresse aux éditeurs qui téléchargent les données SCAN 25® ou SCAN 100® pour ensuite les **rediffuser sous forme de services web ou de flux au sein de leur propre offre**.
+Une nouveauté apparaît avec le forfait **« téléchargement seul et commercialisation de services web »**. Il s’adresse aux éditeurs qui téléchargent les données SCAN 25® ou SCAN 100® pour ensuite les **rediffuser sous forme de services web ou de flux au sein de leur propre offre**.
 
 Ce dispositif n’avait pas d’équivalent dans le précédent barème. L’objectif est avant tout de **clarifier et encadrer la rediffusion** des données IGN par des éditeurs tiers.
 
@@ -112,34 +112,23 @@ L’obtention du forfait nécessite la réalisation d’un contrat avec l’IGN 
 
 ### La reproduction papier
 
-Pour les cartes, topoguides et autres supports graphiques utilisant les données SCAN 25® ou SCAN 100®, le principe de redevance sur le chiffre d’affaires est maintenu.
+Pour les cartes, topoguides et autres supports graphiques utilisant les données SCAN 25® ou SCAN 100®, le principe de redevance sur le chiffre d’affaires est maintenu.
 
 Le nouveau barème fixe la redevance à **6 % du chiffre d’affaires net généré par la vente du support**. Pour les supports distribués gratuitement, le barème est **inchangé**, avec notamment une gratuité pour les impressions inférieures à 100 000 dm².
 
-{% imageContent "/img/partenaires/ign/generalites/actualites/2026-12-licence-scan-25-scan-100/01-2026-12-licence-scan-25-scan100.png", "SCAN 25® Bourg-Saint-Maurice (73)" %}
+{% imageContent "/img/partenaires/ign/generalites/actualites/2026-12-licence-scan-25-scan-100/01-2026-12-licence-scan-25-scan100.png", "SCAN 25® Bourg-Saint-Maurice (73)" %}
 
 ---
 
-### Pourquoi l’IGN fait-il évoluer les tarifs des licences d’exploitation des fonds cartographiques numériques ?
-
-Derrière ces modifications tarifaires se trouvent plusieurs raisons complémentaires et notamment :
-- L’évolution du marché de la consommation de cartographie : l’IGN cherche à trouver un nouvel équilibre entre ouverture des données, soutien aux partenaires producteurs qui alimentent en données les données Cartes et maintien d’un modèle économique autour du 1 : 25 000. Le numérique devient un enjeu central pour assurer la pérennité économique de cet écosystème.
-- Un certain nombre d’actions nous permettent actuellement d’étoffer et d’améliorer l’offre proposée aux différents utilisateurs et éditeurs, les travaux lancés pour réduire de façon significative l’ancienneté du SCAN 25® ou encore le développement d’une offre numérique vectorielle vont dans ce sens.
-- Le passage à la Géoplateforme constitue également un élément déterminant : le forfait streaming ne pouvait pas faire l’objet d’un suivi fiable ces trois dernières années et la révision du barème vient corriger ce problème.
-
-<br>
-
----
-
-### Vous utilisez déjà une clé personnelle SCAN 25®, SCAN 100®
+### Vous utilisez déjà une clé personnelle SCAN 25®, SCAN 100®
 
 Nous vous invitons à [remplir le formulaire](https://analytics-eu.clickdimensions.com/ignfr-agj1s/pages/gn3licblefgqr3ztjxuk8a.html?PageId=21cb7d82e5c6f111aaaf7ced8d7524f0) suivant afin de préciser le cadre d’utilisation de votre permission actuelle et le forfait que vous utilisez. Vous devrez valider aussi votre acceptation de ces nouvelles conditions de licences et de barème qui se mettront en œuvre au 1ᵉʳ avril 2027.
 
 ---
 
-### La clé transitoire SCAN 25®, SCAN 100® et SCAN OACI sera arrêtée le 1ᵉʳ mars 2027
+### La clé transitoire SCAN 25®, SCAN 100® et SCAN OACI sera arrêtée le 1ᵉʳ mars 2027
 
-Lors du passage à la Géoplateforme, une clé transitoire partagée **`ign_scan_ws`** a été mise en place afin d’assurer une continuité d’accès aux données SCAN 25®, SCAN 100® et SCAN OACI.
+Lors du passage à la Géoplateforme, une clé transitoire partagée **`ign_scan_ws`** a été mise en place afin d’assurer une continuité d’accès aux données SCAN 25®, SCAN 100® et SCAN OACI.
 
 La clé **`ign_scan_ws` sera arrêtée le 1ᵉʳ mars 2027**.
 
