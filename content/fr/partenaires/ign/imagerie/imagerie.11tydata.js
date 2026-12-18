@@ -1,7 +1,8 @@
 module.exports = {
+    layout: "layouts/partenaire/article_nav_tertiaire.njk",
     segments: [
         {
-            url: "/partenaires/ign/observations-regulieres-territoire/imagerie/",
+            url: "/partenaires/ign/imagerie/",
             title: "Imagerie",
         },
     ],

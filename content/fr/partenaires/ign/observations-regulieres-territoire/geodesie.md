@@ -7,7 +7,7 @@ tags:
     - Terrain
 eleventyNavigation:
     key: Géodésie
-    order: 4
+    order: 3
 image:
     src: /img/partenaires/ign/obs-reguliere-territoire/geodesie.png
     alt: Géodesie

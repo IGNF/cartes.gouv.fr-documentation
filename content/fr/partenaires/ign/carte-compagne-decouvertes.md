@@ -3,7 +3,7 @@ title: La carte, compagne de vos découvertes
 layout: layouts/partenaire/parent.njk
 eleventyNavigation:
     key: La carte, compagne de vos découvertes
-    order: 7
+    order: 8
 image:
     src: /img/partenaires/ign/carte-compagne-decouvertes.jpg
     alt: La carte, compagne de vos découvertes

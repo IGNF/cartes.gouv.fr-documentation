@@ -7,7 +7,7 @@ tags:
     - Ortho-mosaïque
 eleventyNavigation:
     key: Relief
-    order: 3
+    order: 2
 image:
     src: /img/partenaires/ign/obs-reguliere-territoire/relief.png
     alt: Relief
